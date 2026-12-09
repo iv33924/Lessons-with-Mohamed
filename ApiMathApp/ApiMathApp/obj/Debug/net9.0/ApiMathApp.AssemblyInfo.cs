@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiMathApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7396178157aad527553dd0d819357fbb4c927b05")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiMathApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiMathApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
